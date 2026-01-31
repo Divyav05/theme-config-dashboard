@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ems-primary: #6366f1;
+  --ems-bg: #f8f9ff;
+  --ems-card: #ffffff;
+  --ems-text: #1a1a1a;
+}
+/* Minimal CSS fix if not using Tailwind */
+.grid-cols-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+canvas {
+  max-width: 100% !important;
+}
+body {
+  background-color: var(--ems-bg);
+  color: var(--ems-text);
+}
